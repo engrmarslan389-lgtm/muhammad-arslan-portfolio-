@@ -1,52 +1,33 @@
-# Muhammad Arslan — Portfolio Website
+# Muhammad Arslan — Premium 3D Portfolio
 
-A responsive, dark-themed engineering portfolio with an interactive Three.js semiconductor-chip hero scene.
+A responsive VLSI / Physical Design engineering portfolio featuring a custom interactive Three.js semiconductor package, animated technical visuals, project gallery, skills, experience timeline and contact links.
 
-## Contents
+## Files
+- `index.html` — page content and structure
+- `styles.css` — premium dark visual system, responsive layout and motion
+- `script.js` — interactive 3D chip and navigation
+- `Muhammad-Arslan-CV.pdf` — résumé linked from the site root
+- `assets/Muhammad-Arslan-CV.pdf` — copy for asset organization
 
-- `index.html` — page structure and portfolio content
-- `styles.css` — responsive visual styling and animations
-- `script.js` — interactive 3D chip scene and mobile navigation
-- `assets/Muhammad-Arslan-CV.pdf` — résumé linked from the hero section
-
-## Run locally
-
-Because the 3D scene uses JavaScript modules, serve the folder through a local web server (rather than opening `index.html` directly).
-
-### Python
+## Preview locally
+Run a local server in this folder:
 ```bash
 python -m http.server 8000
 ```
-Then open http://localhost:8000
+Open `http://localhost:8000`. Three.js and Google Fonts are loaded from CDNs, so internet access is required for the 3D model and web fonts.
 
-### VS Code
-Install the Live Server extension, right-click `index.html`, and select **Open with Live Server**.
+## Update the existing GitHub Pages repository
+1. Extract this ZIP.
+2. Open your existing repository on GitHub.
+3. Click **Add file → Upload files**.
+4. Upload and replace `index.html`, `styles.css`, and `script.js`.
+5. Keep your existing `Muhammad-Arslan-CV.pdf` in the repository root. This new source also includes the same PDF.
+6. Commit the changes to `main`.
+7. GitHub Actions should automatically rebuild the Pages site. Check **Actions → pages build and deployment**.
 
-The Three.js module and Google Fonts are loaded from CDNs, so an internet connection is needed for those resources.
+Do not create a new repository or change Pages settings if the current deployment is already configured to use `main` and `/ (root)`.
 
-## Publish with GitHub Pages
-
-1. Create a GitHub repository, for example `muhammad-arslan-portfolio`.
-2. Upload all files and folders from this project. Keep `index.html` at the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for the deployment and open the URL shown in the Pages settings.
-
-Your site will normally be available at:
-`https://YOUR-GITHUB-USERNAME.github.io/muhammad-arslan-portfolio/`
-
-For a user-site repository named `YOUR-GITHUB-USERNAME.github.io`, the URL is:
-`https://YOUR-GITHUB-USERNAME.github.io/`
-
-## Personalize before publishing
-
-- Update the GitHub link in the Contact section to your actual GitHub profile.
-- Confirm the LinkedIn URL and email address.
-- Review the résumé PDF in `assets/`.
-- Add project screenshots, GitHub repositories and any public research links when available.
-- If you want a custom domain, configure it in **Settings → Pages → Custom domain**.
-
-## Notes
-
-The page is static and does not need a backend, database or paid hosting. The contact email link opens the visitor's email application. No contact form data is collected.
+## Before publishing
+- Replace the generic GitHub profile URL in the Contact section with your actual GitHub profile URL.
+- Confirm email and LinkedIn details.
+- Check the CV is the version you want public.

@@ -3,129 +3,111 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b14">
-  <meta name="description" content="Muhammad Arslan — VLSI, ASIC and Physical Design Engineer. Explore IC design, RTL-to-GDSII, ASIC projects and engineering experience.">
-  <title>Muhammad Arslan | VLSI & Physical Design Engineer</title>
+  <meta name="theme-color" content="#050812">
+  <meta name="description" content="Muhammad Arslan — VLSI & Physical Design Engineer. ASIC implementation, digital IC design, RTL-to-GDSII and silicon projects.">
+  <title>Muhammad Arslan — VLSI & Physical Design Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js"
-      }
-    }
-  </script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js"}}</script>
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Muhammad Arslan home"><span class="brand-mark">MA</span><span>MUHAMMAD<span class="brand-muted">ARSLAN</span></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact" class="nav-contact">Let's connect <span>↗</span></a>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+  <header class="topbar">
+    <a class="identity" href="#home"><span class="identity-symbol">M<span>A</span></span><span class="identity-name">MUHAMMAD ARSLAN<small>VLSI / PHYSICAL DESIGN</small></span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="navigation">
+      <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Selected work</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Contact <b>↗</b></a>
     </nav>
   </header>
 
   <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> ELECTRICAL ENGINEER · IC DESIGN</div>
-        <h1>Designing the<br><span class="gradient-text">silicon</span> behind<br>what's next.</h1>
-        <p class="hero-lede">I'm <strong>Muhammad Arslan</strong>, a VLSI &amp; Physical Design Engineer focused on digital IC design, ASIC implementation and the RTL-to-GDSII journey.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-ghost" href="Muhammad-Arslan-CV.pdf" target="_blank" rel="noopener">View résumé <span>↓</span></a>
-        </div>
-        <div class="hero-meta"><span>BASED IN RAWALPINDI, PAKISTAN</span><span class="meta-line"></span><span>OPEN TO ENGINEERING OPPORTUNITIES</span></div>
+    <section class="hero wrap" id="home">
+      <div class="hero-content">
+        <div class="availability"><i></i> ENGINEERING · SILICON · SYSTEMS</div>
+        <div class="hero-overline">ELECTRICAL ENGINEER / IC DESIGN</div>
+        <h1>From <em>RTL</em><br>to <span class="outline-word">reality.</span></h1>
+        <p class="hero-description">I’m <strong>Muhammad Arslan</strong> — a VLSI &amp; Physical Design Engineer focused on digital IC design, ASIC implementation and the journey from synthesizable RTL to silicon.</p>
+        <div class="hero-buttons"><a class="btn btn-main" href="#work">Explore selected work <span>↗</span></a><a class="btn btn-line" href="Muhammad-Arslan-CV.pdf" target="_blank" rel="noopener">View résumé <span>↓</span></a></div>
+        <div class="hero-foot"><span>RAWALPINDI, PAKISTAN</span><span class="hero-foot-line"></span><span>FAST-NUCES · MS IC DESIGN</span></div>
       </div>
-      <div class="hero-visual">
-        <div class="visual-label label-top"><span>FIG. 01</span> SILICON / SYSTEMS</div>
-        <div id="chip-scene" aria-label="Interactive 3D semiconductor chip illustration"></div>
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="chip-caption"><span class="caption-dot"></span> DIGITAL IC / 3D INTERACTIVE MODEL</div>
-        <div class="visual-label label-bottom">RTL <span>→</span> GDSII</div>
+      <div class="hero-stage">
+        <div class="stage-top"><span>01 — SILICON STUDY</span><span>INTERACTIVE MODEL <i>●</i></span></div>
+        <div id="chip-canvas" aria-label="Interactive 3D semiconductor chip; drag to rotate"></div>
+        <div class="stage-hud hud-left"><b>CORE / 04</b><span>LOGIC ARRAY</span></div>
+        <div class="stage-hud hud-right"><b>65 nm</b><span>CMOS PROCESS</span></div>
+        <div class="stage-bottom"><span class="pulse"></span> DRAG TO ROTATE <span class="stage-coord">X 014.2 / Y 092.8</span></div>
       </div>
-      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+      <div class="hero-index">01 <span>—</span> 05</div>
     </section>
 
-    <section class="ticker" aria-label="Technical focus">
-      <div class="ticker-track"><span>VLSI DESIGN</span><i>✳</i><span>ASIC IMPLEMENTATION</span><i>✳</i><span>PHYSICAL DESIGN</span><i>✳</i><span>RTL-TO-GDSII</span><i>✳</i><span>STATIC TIMING ANALYSIS</span><i>✳</i><span>VLSI DESIGN</span><i>✳</i><span>ASIC IMPLEMENTATION</span><i>✳</i><span>PHYSICAL DESIGN</span><i>✳</i><span>RTL-TO-GDSII</span><i>✳</i></div>
-    </section>
+    <div class="marquee"><div class="marquee-track"><span>RTL-TO-GDSII</span><b>✳</b><span>ASIC IMPLEMENTATION</span><b>✳</b><span>PHYSICAL DESIGN</span><b>✳</b><span>STATIC TIMING ANALYSIS</span><b>✳</b><span>DIGITAL IC DESIGN</span><b>✳</b><span>RTL-TO-GDSII</span><b>✳</b><span>ASIC IMPLEMENTATION</span><b>✳</b><span>PHYSICAL DESIGN</span><b>✳</b><span>STATIC TIMING ANALYSIS</span></div></div>
 
-    <section class="section section-wrap about-section" id="about">
-      <div class="section-kicker">01 / ABOUT</div>
-      <div class="about-grid">
-        <div><h2>From logic<br>to <span class="gradient-text">layout.</span></h2></div>
-        <div class="about-body">
-          <p class="large-copy">I work at the intersection of digital design and silicon implementation — turning synthesizable RTL into physical layouts ready for verification and tapeout.</p>
-          <p>I'm pursuing an M.S. in Electrical Engineering (IC Design) at FAST-NUCES. My experience includes RTL development and simulation, logic synthesis, floorplanning, placement, clock tree synthesis, routing, timing analysis and physical verification.</p>
-          <div class="stats-row">
-            <div class="stat"><strong>3.88<span>/4.00</span></strong><small>MS CGPA</small></div>
-            <div class="stat"><strong>3.89<span>/4.00</span></strong><small>BS CGPA</small></div>
-            <div class="stat"><strong>65<span>nm</span></strong><small>ASIC TAPEOUT PROJECT</small></div>
-          </div>
-        </div>
+    <section class="section wrap about" id="about">
+      <div class="section-label"><span>01 / PROFILE</span><span class="label-rule"></span><span>WHO I AM</span></div>
+      <div class="about-layout">
+        <h2>Engineering<br>the <span class="gradient">details.</span></h2>
+        <div class="about-copy"><p class="lead">I enjoy solving problems where digital logic meets physical silicon — making designs functional, implementable and verifiable.</p><p>Currently pursuing an M.S. in Electrical Engineering (IC Design) at FAST-NUCES, I have hands-on experience with RTL development, logic synthesis, floorplanning, placement, clock tree synthesis, routing, static timing analysis and physical verification.</p><div class="metric-grid"><div><strong>3.88<span>/4.00</span></strong><small>MS CGPA</small></div><div><strong>3.89<span>/4.00</span></strong><small>BS CGPA</small></div><div><strong>65<span>nm</span></strong><small>CMOS TAPEOUT PROJECT</small></div></div></div>
       </div>
     </section>
 
-    <section class="section section-wrap" id="expertise">
-      <div class="section-heading"><div><div class="section-kicker">02 / EXPERTISE</div><h2>Engineering <span class="gradient-text">toolkit.</span></h2></div><p>Core capabilities and tools used across digital IC design and physical implementation.</p></div>
-      <div class="expertise-grid">
-        <article class="skill-card"><div class="card-index">01</div><div class="skill-icon">⌘</div><h3>Physical Design</h3><p>RTL-to-GDSII flow, floorplanning, placement, CTS, routing and GDSII generation.</p><div class="tags"><span>Innovus</span><span>OpenROAD</span><span>Fusion Compiler</span></div></article>
-        <article class="skill-card"><div class="card-index">02</div><div class="skill-icon">⌁</div><h3>Timing &amp; Analysis</h3><p>Setup/hold checks, slack, clock skew, critical-path analysis and timing constraints.</p><div class="tags"><span>STA</span><span>SDC</span><span>Tempus</span></div></article>
-        <article class="skill-card"><div class="card-index">03</div><div class="skill-icon">⌬</div><h3>RTL &amp; Verification</h3><p>Synthesizable RTL, digital logic, FSM design, simulation and waveform analysis.</p><div class="tags"><span>Verilog</span><span>SystemVerilog</span><span>Xcelium</span></div></article>
-        <article class="skill-card"><div class="card-index">04</div><div class="skill-icon">▦</div><h3>Custom IC Design</h3><p>CMOS circuit design, custom layout, mixed-signal concepts and post-layout checks.</p><div class="tags"><span>Virtuoso</span><span>DRC / LVS</span><span>CMOS</span></div></article>
+    <section class="section wrap capabilities" id="capabilities">
+      <div class="section-label"><span>02 / CAPABILITIES</span><span class="label-rule"></span><span>WHAT I WORK WITH</span></div>
+      <div class="section-title-row"><h2>Technical <span class="gradient">stack.</span></h2><p>Tools, methods and engineering disciplines across the digital IC implementation flow.</p></div>
+      <div class="capability-grid">
+        <article class="capability"><div class="cap-head"><span>01</span><span class="cap-glyph">⌘</span></div><h3>Physical Design</h3><p>RTL-to-GDSII, synthesis, floorplanning, placement, CTS, routing and GDSII generation.</p><div class="chip-tags"><i>Genus</i><i>Innovus</i><i>OpenROAD</i><i>Fusion Compiler</i></div></article>
+        <article class="capability"><div class="cap-head"><span>02</span><span class="cap-glyph">⌁</span></div><h3>Timing Analysis</h3><p>Setup and hold analysis, clock skew, slack, critical paths and timing constraints.</p><div class="chip-tags"><i>STA</i><i>SDC</i><i>Tempus</i></div></article>
+        <article class="capability"><div class="cap-head"><span>03</span><span class="cap-glyph">⌬</span></div><h3>RTL &amp; Verification</h3><p>Synthesizable RTL, digital logic, FSM design, functional simulation and waveform analysis.</p><div class="chip-tags"><i>Verilog</i><i>SystemVerilog</i><i>Xcelium</i></div></article>
+        <article class="capability"><div class="cap-head"><span>04</span><span class="cap-glyph">▦</span></div><h3>Custom IC Design</h3><p>CMOS circuit design, custom layout, DRC, LVS and post-layout verification.</p><div class="chip-tags"><i>Virtuoso</i><i>DRC / LVS</i><i>65 / 130 / 180 nm</i></div></article>
       </div>
-      <div class="tools-band"><span class="tools-label">EDA &amp; ENGINEERING TOOLS</span><div class="tool-list"><span>Cadence Genus</span><span>Cadence Innovus</span><span>Cadence Virtuoso</span><span>Keysight ADS</span><span>Altium Designer</span><span>DipTrace</span><span>OpenROAD</span><span>Yosys</span></div></div>
+      <div class="tool-ribbon"><span>EDA TOOLBOX</span><div>Cadence Genus <b>·</b> Cadence Innovus <b>·</b> Cadence Virtuoso <b>·</b> Keysight ADS <b>·</b> Altium Designer <b>·</b> DipTrace <b>·</b> Yosys <b>·</b> OpenROAD</div></div>
     </section>
 
-    <section class="section section-wrap projects-section" id="projects">
-      <div class="section-heading"><div><div class="section-kicker">03 / SELECTED WORK</div><h2>Built with <span class="gradient-text">purpose.</span></h2></div><p>A selection of IC design, ASIC implementation and embedded engineering projects.</p></div>
-      <div class="project-list">
-        <article class="project-card featured">
-          <div class="project-art art-chip"><div class="art-grid"></div><div class="art-chip-core"><span>AC</span><small>4-BIT</small></div><div class="art-corner">65 NM CMOS</div></div>
-          <div class="project-info"><div class="project-topline"><span>01 / TAPEOUT PROJECT</span><span>ASIC · CUSTOM LAYOUT</span></div><h3>4-Bit AC Nano-Processor</h3><p>Designed CMOS processor blocks and developed custom layouts in Cadence Virtuoso. Performed DRC, LVS and post-layout verification as part of a low-power processor tapeout project.</p><div class="tags"><span>65 nm CMOS</span><span>Cadence Virtuoso</span><span>DRC / LVS</span><span>Tapeout</span></div></div>
+    <section class="section wrap work" id="work">
+      <div class="section-label"><span>03 / SELECTED WORK</span><span class="label-rule"></span><span>PROJECTS &amp; IMPLEMENTATION</span></div>
+      <div class="section-title-row"><h2>Proof of <span class="gradient">practice.</span></h2><p>Selected projects spanning custom layout, digital implementation and embedded hardware.</p></div>
+      <div class="project-grid">
+        <article class="project project-large">
+          <div class="project-visual visual-processor"><div class="visual-grid"></div><div class="processor-package"><div class="processor-inner"><small>AC</small><b>04</b><em>NANO PROCESSOR</em></div></div><div class="visual-stamp">65 NM / CMOS</div><span class="visual-cross cross-a">+</span><span class="visual-cross cross-b">+</span></div>
+          <div class="project-detail"><div class="project-meta"><span>01 — TAPEOUT PROJECT</span><span>ASIC / CUSTOM LAYOUT</span></div><h3>4-Bit AC Nano-Processor</h3><p>Designed CMOS processor blocks and developed custom layouts in Cadence Virtuoso using 65 nm CMOS. Performed DRC, LVS and post-layout verification as part of a low-power processor tapeout project.</p><div class="chip-tags"><i>Cadence Virtuoso</i><i>65 nm CMOS</i><i>DRC / LVS</i><i>Tapeout</i></div></div>
         </article>
-        <article class="project-card">
-          <div class="project-art art-flow"><div class="flow-node">RTL</div><span class="flow-arrow">→</span><div class="flow-node">SYN</div><span class="flow-arrow">→</span><div class="flow-node">P&amp;R</div><span class="flow-arrow">→</span><div class="flow-node">GDS</div><div class="art-corner">IMPLEMENTATION FLOW</div></div>
-          <div class="project-info"><div class="project-topline"><span>02 / DIGITAL IC</span><span>RTL-TO-GDSII</span></div><h3>Parameterized Digital Blocks</h3><p>Developed and simulated parameterized multiplexer, data-driver and register RTL modules. Completed synthesis, physical implementation, timing analysis, physical verification and GDSII generation.</p><div class="tags"><span>Verilog</span><span>Genus</span><span>Innovus</span><span>STA</span></div></div>
+        <article class="project">
+          <div class="project-visual visual-flow"><div class="flow-stack"><span>RTL</span><b>↓</b><span>SYNTHESIS</span><b>↓</b><span>PLACE &amp; ROUTE</span><b>↓</b><span>GDSII</span></div><div class="visual-stamp">IMPLEMENTATION FLOW</div></div>
+          <div class="project-detail"><div class="project-meta"><span>02 — DIGITAL IC</span><span>RTL-TO-GDSII</span></div><h3>Parameterized Digital Blocks</h3><p>Developed and simulated parameterized multiplexer, data-driver and register RTL modules. Completed synthesis, physical implementation, timing analysis, physical verification and GDSII generation.</p><div class="chip-tags"><i>Verilog</i><i>Genus</i><i>Innovus</i><i>STA</i></div></div>
         </article>
-        <article class="project-card">
-          <div class="project-art art-cnn"><div class="cnn-matrix"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cnn-label">CNN<br>ACCELERATOR</div><div class="art-corner">EDGE COMPUTING</div></div>
-          <div class="project-info"><div class="project-topline"><span>03 / RESEARCH &amp; DESIGN</span><span>EDGE AI HARDWARE</span></div><h3>CNN Accelerator for Edge Devices</h3><p>Developed a modular accelerator architecture involving a processing element, quantization and clipping, ReLU activation, pooling and stride-based array organization, with on-chip buffering.</p><div class="tags"><span>Verilog</span><span>RTL Architecture</span><span>Quantization</span><span>On-chip Memory</span></div></div>
+        <article class="project">
+          <div class="project-visual visual-cnn"><div class="matrix-wrap"><div class="matrix"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="matrix-label">CNN<br>ACCELERATOR</div></div><div class="visual-stamp">EDGE COMPUTING</div></div>
+          <div class="project-detail"><div class="project-meta"><span>03 — HARDWARE ARCHITECTURE</span><span>EDGE AI</span></div><h3>CNN Accelerator for Edge Devices</h3><p>Developed a modular accelerator architecture with a processing element, quantization and clipping, ReLU activation, pooling, stride-based array organization and on-chip buffering.</p><div class="chip-tags"><i>Verilog</i><i>RTL Architecture</i><i>Quantization</i><i>On-chip Memory</i></div></div>
         </article>
-        <article class="project-card">
-          <div class="project-art art-radar"><div class="radar-sweep"></div><div class="radar-ring ring-a"></div><div class="radar-ring ring-b"></div><div class="radar-ring ring-c"></div><div class="radar-center"></div><div class="art-corner">180° SCAN</div></div>
-          <div class="project-info"><div class="project-topline"><span>04 / FINAL YEAR PROJECT</span><span>EMBEDDED SYSTEMS</span></div><h3>Arduino Radar Defense System</h3><p>Built a radar-style object detection prototype using an Arduino and ultrasonic sensor, with real-time distance measurement, servo-based 180-degree scanning and Processing IDE visualization.</p><div class="tags"><span>Arduino</span><span>Ultrasonic Sensor</span><span>Processing IDE</span></div></div>
+        <article class="project">
+          <div class="project-visual visual-radar"><div class="radar"><span></span><i></i><b></b></div><div class="visual-stamp">180° SCANNING</div></div>
+          <div class="project-detail"><div class="project-meta"><span>04 — FINAL YEAR PROJECT</span><span>EMBEDDED SYSTEMS</span></div><h3>Arduino Radar Defense System</h3><p>Built an object-detection prototype using Arduino and ultrasonic sensing, with real-time distance measurement, 180-degree servo scanning and Processing IDE visualization.</p><div class="chip-tags"><i>Arduino</i><i>Ultrasonic Sensor</i><i>Processing IDE</i></div></div>
         </article>
       </div>
     </section>
 
-    <section class="section section-wrap journey-section" id="journey">
-      <div class="section-heading"><div><div class="section-kicker">04 / JOURNEY</div><h2>Learning by <span class="gradient-text">building.</span></h2></div><p>Academic background and practical engineering experience.</p></div>
+    <section class="section wrap journey" id="journey">
+      <div class="section-label"><span>04 / JOURNEY</span><span class="label-rule"></span><span>EDUCATION &amp; EXPERIENCE</span></div>
+      <div class="section-title-row"><h2>Built through <span class="gradient">experience.</span></h2><p>Academic development and hands-on engineering roles.</p></div>
       <div class="timeline">
-        <article class="timeline-item"><div class="timeline-date">AUG 2025 — DEC 2026 <span>EXPECTED</span></div><div class="timeline-marker"></div><div class="timeline-content"><h3>M.S. Electrical Engineering — IC Design</h3><h4>FAST-NUCES · Islamabad</h4><p>CGPA: 3.88/4.00. Coursework includes digital IC synthesis and physical design, mixed-signal IC design, SoC packaging and signal integrity, and design verification.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">AUG 2025 — JUN 2026</div><div class="timeline-marker"></div><div class="timeline-content"><h3>IC Design Trainee</h3><h4>FAST-NUCES Integrated Circuits Design (ICD) Lab</h4><p>Developed and verified synthesizable Verilog RTL; worked through synthesis and physical implementation using Cadence Genus and Innovus, including floorplanning, placement, CTS, routing, STA and physical verification.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">APR 2025 — AUG 2025</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Electrical Engineer</h3><h4>Centre of Research and Development in Electronics (CORDE)</h4><p>Designed an LED driver module using BP2861X and an Intelligent Power Module using FSAM30SH60A. Prepared schematics and PCB layouts using DipTrace and Altium Designer.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">AUG 2024 — JAN 2025</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Electrical Engineering Intern</h3><h4>National Radio &amp; Telecommunication Corporation (NRTC)</h4><p>Supported electrical system performance analysis, engineering testing and technical documentation.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">JUL 2023 — AUG 2023</div><div class="timeline-marker"></div><div class="timeline-content"><h3>Electrical Engineering Intern</h3><h4>National Transmission &amp; Dispatch Company (NTDC)</h4><p>Assisted with electrical system testing, performance analysis and engineering documentation.</p></div></article>
-        <article class="timeline-item"><div class="timeline-date">2020 — 2024</div><div class="timeline-marker"></div><div class="timeline-content"><h3>B.S. Electrical Engineering — Electronics</h3><h4>Army Public College of Management &amp; Sciences · UET Taxila affiliated</h4><p>CGPA: 3.89/4.00. Graduated with Honors and secured 2nd position in the graduating batch.</p></div></article>
+        <article><time>AUG 2025 — DEC 2026 <small>EXPECTED</small></time><span class="timeline-node"></span><div><h3>M.S. Electrical Engineering — IC Design</h3><h4>FAST-NUCES · Islamabad</h4><p>CGPA: 3.88/4.00. Relevant coursework includes digital IC synthesis and physical design, mixed-signal IC design, SoC packaging and signal integrity, and design verification.</p></div></article>
+        <article><time>AUG 2025 — JUN 2026</time><span class="timeline-node"></span><div><h3>IC Design Trainee</h3><h4>FAST-NUCES Integrated Circuits Design (ICD) Lab</h4><p>Developed and verified synthesizable Verilog RTL; worked with Genus and Innovus on synthesis and physical implementation, including floorplanning, placement, CTS, routing, STA and physical verification.</p></div></article>
+        <article><time>APR 2025 — AUG 2025</time><span class="timeline-node"></span><div><h3>Electrical Engineer</h3><h4>Centre of Research and Development in Electronics (CORDE)</h4><p>Designed an LED driver module using BP2861X and an Intelligent Power Module using FSAM30SH60A. Prepared schematics and PCB layouts using DipTrace and Altium Designer.</p></div></article>
+        <article><time>AUG 2024 — JAN 2025</time><span class="timeline-node"></span><div><h3>Electrical Engineering Intern</h3><h4>National Radio &amp; Telecommunication Corporation (NRTC)</h4><p>Supported electrical system performance analysis, engineering testing and technical documentation.</p></div></article>
+        <article><time>JUL 2023 — AUG 2023</time><span class="timeline-node"></span><div><h3>Electrical Engineering Intern</h3><h4>National Transmission &amp; Dispatch Company (NTDC)</h4><p>Assisted with electrical system testing, performance analysis and engineering documentation.</p></div></article>
+        <article><time>2020 — 2024</time><span class="timeline-node"></span><div><h3>B.S. Electrical Engineering — Electronics</h3><h4>Army Public College of Management &amp; Sciences · UET Taxila affiliated</h4><p>CGPA: 3.89/4.00. Graduated with Honors and secured 2nd position in the graduating batch.</p></div></article>
       </div>
     </section>
 
-    <section class="credentials">
-      <div class="section-wrap credentials-inner"><div><div class="section-kicker">CREDENTIALS</div><h2>Grounded in fundamentals.<br><span class="gradient-text">Driven by precision.</span></h2></div><div class="credential-items"><div><span class="credential-symbol">✦</span><p><strong>Registered Engineer</strong><small>Pakistan Engineering Council (PEC)</small></p></div><div><span class="credential-symbol">Ⅱ</span><p><strong>Graduated with Honors</strong><small>B.S. Electrical Engineering (Electronics)</small></p></div><div><span class="credential-symbol">02</span><p><strong>2nd Position</strong><small>BS Electrical Engineering graduating batch · APCOMS</small></p></div></div></div>
-    </section>
+    <section class="recognition"><div class="wrap recognition-inner"><div><div class="section-label"><span>RECOGNITION</span><span class="label-rule"></span></div><h2>Precision is a<br><span class="gradient">discipline.</span></h2></div><div class="recognition-list"><div><b>PEC</b><p><strong>Registered Engineer</strong><small>Pakistan Engineering Council</small></p></div><div><b>02</b><p><strong>Second Position</strong><small>BS Electrical Engineering graduating batch · APCOMS</small></p></div><div><b>HON</b><p><strong>Graduated with Honors</strong><small>B.S. Electrical Engineering (Electronics)</small></p></div></div></div></section>
 
-    <section class="section section-wrap contact-section" id="contact">
-      <div class="section-kicker">05 / CONTACT</div>
-      <div class="contact-layout"><div><h2>Let's build<br>something <span class="gradient-text">meaningful.</span></h2><p class="contact-lede">Interested in VLSI, ASIC implementation, physical design or collaborative engineering work? I'd be glad to connect.</p></div><div class="contact-links"><a href="mailto:engr.m.arslan389@gmail.com"><span>EMAIL</span><strong>engr.m.arslan389@gmail.com</strong><b>↗</b></a><a href="https://www.linkedin.com/in/engrmuhammadarslan" target="_blank" rel="noopener"><span>LINKEDIN</span><strong>Connect professionally</strong><b>↗</b></a><a href="https://github.com/" target="_blank" rel="noopener"><span>GITHUB</span><strong>Add your GitHub profile</strong><b>↗</b></a></div></div>
+    <section class="section wrap contact" id="contact">
+      <div class="section-label"><span>05 / CONNECT</span><span class="label-rule"></span><span>LET'S TALK ENGINEERING</span></div>
+      <div class="contact-grid"><div><h2>Let's make<br>the next <span class="gradient">connection.</span></h2><p>Interested in VLSI, ASIC implementation, physical design or collaborative engineering work? I’d be glad to connect.</p></div><div class="contact-list"><a href="mailto:engr.m.arslan389@gmail.com"><small>EMAIL</small><strong>engr.m.arslan389@gmail.com</strong><b>↗</b></a><a href="https://www.linkedin.com/in/engrmuhammadarslan" target="_blank" rel="noopener"><small>LINKEDIN</small><strong>Connect professionally</strong><b>↗</b></a><a href="https://github.com/" target="_blank" rel="noopener"><small>GITHUB</small><strong>GitHub profile <em>(update profile URL)</em></strong><b>↗</b></a><a href="Muhammad-Arslan-CV.pdf" target="_blank" rel="noopener"><small>RÉSUMÉ</small><strong>Open résumé PDF</strong><b>↓</b></a></div></div>
     </section>
   </main>
-
-  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">MA</span><span>MUHAMMAD<span class="brand-muted">ARSLAN</span></span></a><span>DESIGNED &amp; BUILT WITH PRECISION.</span><span>© <span id="year"></span> MUHAMMAD ARSLAN</span></footer>
+  <footer class="footer wrap"><a class="identity" href="#home"><span class="identity-symbol">M<span>A</span></span><span class="identity-name">MUHAMMAD ARSLAN<small>VLSI / PHYSICAL DESIGN</small></span></a><span>ENGINEERED WITH INTENT.</span><span>© <b id="year"></b> MUHAMMAD ARSLAN</span></footer>
   <script type="module" src="script.js"></script>
 </body>
 </html>
